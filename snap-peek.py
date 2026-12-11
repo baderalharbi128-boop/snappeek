@@ -29,7 +29,7 @@ def print_banner():
 
 def parse_snapchat_data(username):
     r = requests.get(
-        f"https://www.snapchat.com/@{username}", headers=headers, timeout=10
+        f"https://www.snapchat.com/@ft.zll", headers=headers, timeout=10
     )
 
     response_text = r.text
